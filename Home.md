@@ -2,3 +2,5 @@
 
 
 [[보안|security]]
+
+[[파이썬|python]]
