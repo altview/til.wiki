@@ -5,7 +5,7 @@
 ## 예제
 ```python
 import memcache
-mc = memcache.Client(['127.0.0.1:11211'], debug=0)
+mc = memcache.Client(['127.0.0.1:11211'], debug=0)   # memcached가 주로 11211 포트를 사용 함
 
 mc.set("some_key", "Some value")
 value = mc.get("some_key")
