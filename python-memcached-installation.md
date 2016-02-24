@@ -1,8 +1,9 @@
 # memcached 파이썬 라이브러리 설치 및 사용 예제
 `$> sudo apt-get install python-memcache`
 
-`import memcache
-mc = memcache.Client(['127.0.0.1:11211'], debug=0)`
+```
+import memcache
+mc = memcache.Client(['127.0.0.1:11211'], debug=0)
 
 mc.set("some_key", "Some value")
 value = mc.get("some_key")
@@ -20,4 +21,5 @@ mc.incr("key")
 mc.incr("key")
 #mc.decr("key")
 value=mc.get("key")
-print(value)`
+print(value)
+```
