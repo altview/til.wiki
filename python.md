@@ -1,1 +1,1 @@
-[[파이선 설치|python/installation]]
+[[파이선 설치|python-installation]]
