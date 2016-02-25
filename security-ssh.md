@@ -1,5 +1,5 @@
 - su - 를 통해 현재 아이디로 루트로 사용자 전환이 되는지 확인한다.
-- 루트 상태에서 `vi /etc/ssh/sshd_config`  를 친다. 
+- 루트 상태에서 `vi /etc/ssh/sshd_config`  를 친다. 아래와 같이 두가지를 변경한다.
 - `PermitRootLogin no`
 - `LoginGraceTime 10`
 
