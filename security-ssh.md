@@ -4,3 +4,7 @@
 - `LoginGraceTime 10`
 
 - 그리고 가능하면 포트도 22번에서 다른 포트로 바꾼다. 바꾸기 전에 바꿀 포트가 방화벽으로 막혀 있지는 않나 먼저 확인.
+
+## 접속 시도 점검
+- `zgrep sshd /var/log/auth.log* | grep rhost | sed -re 's/.*rhost=([^ ]+).*/\1/' | sort -u`
+- 하여간 /var/log/auth.log 를 보면 최근에 접속 시도한 흔적들을 볼 수 있다. 
