@@ -1,0 +1,1 @@
+[[memcached 해시 방식 | etc-memcached-hash ]]
