@@ -1,0 +1,4 @@
+- 간단한 결론 
+- 읽기 위주이면 MyISAM이 빠르다.
+- 쓰기가 더 많다면 특정 row에만 lock을 걸 수 있는 innodb기능 때문에 innodb가 유리. 진짜 그럴까 궁금. 
+- [http://dba.stackexchange.com/questions/75091/why-are-simple-selects-on-innodb-100x-slower-than-on-myisam](http://dba.stackexchange.com/questions/75091/why-are-simple-selects-on-innodb-100x-slower-than-on-myisam)
