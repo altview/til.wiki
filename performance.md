@@ -1,3 +1,4 @@
 - [[memcached|performance-memcached]]
 - [[언어별 성능 비교|performance-language-comparison]]
 - [[MyISAM vs InnoDB | performance-myisam-vs-innodb ]]
+- [[초당 1만명을 serve하기 위해서는? | performance-c10k-problem]]
